@@ -1,0 +1,5 @@
+{
+  "name": "Velocity - Real-Time Ride System Simulator",
+  "description": "A high-fidelity simulation of ride-hailing systems featuring real-time driver matching, graph-based routing, and nearest-neighbor visualization.",
+  "requestFramePermissions": []
+}
